@@ -41,7 +41,7 @@ Screenshots:
 - automated_tests.png
 
 ### Requirements
-- Python 3.10 or later
+- Python 3.10+ (tested with Python 3.14.10)
 - No external Python packages required.
 
 ### How to Run
