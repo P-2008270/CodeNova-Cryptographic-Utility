@@ -29,6 +29,17 @@ Cryptographic/
 - test_crypto.py
 - README.md
 
+Screenshots:
+- main_menu.png
+- sha256_hash.png
+- file_hash.png
+- pbkdf2_key.png
+- hmac_generation.png
+- hmac_success.png
+- checksum_success.png
+- checksum_failed.png
+- automated_tests.png
+
 ### Requirements
 - Python 3.10 or later
 - No external Python packages required.
@@ -54,6 +65,8 @@ py -m unittest -v
 ### Security Concepts
 
 **Hashing:** SHA-256 and SHA-512 generate fixed-length message digests. Cryptographic hashes help detect changes but are not encryption.
+
+**Collision Resistance:** A cryptographic hash function is designed to make it computationally difficult to find two different inputs that produce the same hash value.
 
 **Salting:** Random salts help protect password-derived values against precomputed attacks.
 
